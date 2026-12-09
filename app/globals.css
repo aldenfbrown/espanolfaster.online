@@ -41,30 +41,6 @@ select:focus-visible {
   width: min(1100px, calc(100% - 48px));
   margin: auto;
 }
-.nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 24px 0;
-  border-bottom: 1px solid var(--line);
-  font-size: 14px;
-}
-.brand {
-  font-weight: 700;
-  font-size: 20px;
-}
-.brand b {
-  display: inline-grid;
-  place-items: center;
-  background: var(--accent);
-  color: white;
-  border-radius: 50%;
-  width: 30px;
-  height: 30px;
-}
-.brand em {
-  font-weight: 400;
-}
 .eyebrow,
 small {
   font:
@@ -300,9 +276,6 @@ footer {
   .lesson strong {
     font-size: 19px;
   }
-  .nav {
-    gap: 10px;
-  }
   .methods,
   .plan {
     padding: 55px 0;
@@ -327,21 +300,6 @@ footer {
 body {
   background: var(--paper);
   border-top: 8px solid var(--accent);
-}
-.nav {
-  border-bottom: 3px solid var(--blue);
-}
-.brand b {
-  background: var(--blue);
-  border-radius: 4px;
-  transform: rotate(-8deg);
-}
-.brand {
-  color: var(--blue);
-}
-.nav > a:last-child {
-  font-weight: 700;
-  color: var(--accent);
 }
 h1,
 h2 {
@@ -465,8 +423,5 @@ footer {
 @media (max-width: 700px) {
   .lesson strong {
     font-size: 21px;
-  }
-  .nav {
-    padding: 18px 0;
   }
 }
