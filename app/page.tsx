@@ -1,5 +1,6 @@
 'use client';
 import { useState, useEffect } from 'react';
+import Header from '../components/header/header';
 import Hero from '../components/hero/hero';
 const lessons = [
   {
@@ -116,12 +117,7 @@ export default function Home() {
   }
   return (
     <>
-      <header className="wrap nav">
-        <a href="#" className="brand">
-          <b>¡</b> español / <em>faster</em>
-        </a>
-        <a href="#plan">Daily plan ↗</a>
-      </header>
+      <Header />
       <main>
         <Hero />
         <section className="wrap methods" id="methods">
