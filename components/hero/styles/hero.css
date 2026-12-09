@@ -73,7 +73,9 @@
 }
 
 .hero .book strong {
-  font: bold clamp(45px, 5vw, 62px) Georgia, serif;
+  font:
+    bold clamp(45px, 5vw, 62px) Georgia,
+    serif;
   letter-spacing: -5px;
 }
 
@@ -88,7 +90,9 @@
   border: 2px solid var(--ink);
   border-radius: 40px;
   padding: 12px 20px;
-  font: italic bold 20px Georgia, serif;
+  font:
+    italic bold 20px Georgia,
+    serif;
   box-shadow: 4px 4px var(--ink);
 }
 
