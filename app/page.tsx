@@ -2,6 +2,7 @@
 import { useState, useEffect } from 'react';
 import Header from '../components/header/header';
 import Hero from '../components/hero/hero';
+import BackgroundSliderComponent from '../components/background-slider/background-slider';
 const lessons = [
   {
     title: 'Learn the words that matter.',
@@ -118,6 +119,7 @@ export default function Home() {
   return (
     <>
       <Header />
+      <BackgroundSliderComponent />
       <main>
         <Hero />
         <section className="wrap methods" id="methods">
