@@ -2,3 +2,7 @@ node_modules/
 .next/
 out/
 *.tsbuildinfo
+.history/*
+.open-next/*
+.vscode/*
+.wrangler/*
