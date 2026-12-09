@@ -1,0 +1,221 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 50px;
+  align-items: center;
+  padding: 80px 0 100px;
+}
+
+.hero small {
+  display: block;
+  margin-top: 15px;
+  color: #526056;
+  letter-spacing: 0;
+}
+
+.hero .art {
+  position: relative;
+  min-height: 430px;
+  overflow: hidden;
+  background-color: var(--blue);
+  background-image:
+    radial-gradient(ellipse at center, #fff2d9 0 7%, transparent 8%),
+    conic-gradient(
+      from 45deg at 50% 50%,
+      transparent 0 12%,
+      #ffffff18 12% 25%,
+      transparent 25% 37%,
+      #ffffff18 37% 50%,
+      transparent 50% 62%,
+      #ffffff18 62% 75%,
+      transparent 75% 87%,
+      #ffffff18 87%
+    );
+  background-size: 44px 44px;
+  border: 8px solid var(--blue);
+  border-radius: 48% 48% 8px 8px;
+  outline: 2px solid var(--blue);
+  outline-offset: 5px;
+}
+
+.hero .sun {
+  position: absolute;
+  width: 245px;
+  height: 245px;
+  background: var(--gold);
+  border-radius: 50%;
+  left: 50%;
+  top: 65px;
+  transform: translateX(-50%);
+}
+
+.hero .book {
+  position: absolute;
+  top: 100px;
+  left: 50%;
+  z-index: 2;
+  transform: translateX(-50%) rotate(-9deg);
+  width: 210px;
+  height: 270px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 25px;
+  background: var(--paper);
+  color: var(--blue);
+  border: 3px solid var(--ink);
+  box-shadow: 12px 12px 0 #102e65;
+}
+
+.hero .book > span {
+  font: bold 11px/1.6 monospace;
+  letter-spacing: 2px;
+}
+
+.hero .book strong {
+  font: bold clamp(45px, 5vw, 62px) Georgia, serif;
+  letter-spacing: -5px;
+}
+
+.hero .book strong span {
+  color: var(--accent);
+}
+
+.hero .bubble {
+  position: absolute;
+  z-index: 3;
+  background: white;
+  border: 2px solid var(--ink);
+  border-radius: 40px;
+  padding: 12px 20px;
+  font: italic bold 20px Georgia, serif;
+  box-shadow: 4px 4px var(--ink);
+}
+
+.hero .bubble.first {
+  top: 75px;
+  left: 5%;
+  background: #fff2d9;
+  color: var(--accent);
+}
+
+.hero .bubble.second {
+  top: 220px;
+  right: 4%;
+  background: #f6c84b;
+  color: var(--ink);
+}
+
+.hero .spark {
+  position: absolute;
+  right: 12%;
+  top: 85px;
+  color: var(--paper);
+  font-size: 40px;
+}
+
+.hero .papel {
+  position: absolute;
+  z-index: 4;
+  top: 34px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  transform: rotate(-5deg);
+}
+
+.hero .papel span {
+  width: 47px;
+  height: 45px;
+  background-color: var(--accent);
+  background-image:
+    radial-gradient(circle at 50% 42%, #164a9c 0 5px, transparent 6px),
+    radial-gradient(circle at 25% 65%, #164a9c 0 3px, transparent 4px),
+    radial-gradient(circle at 75% 65%, #164a9c 0 3px, transparent 4px);
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 85%,
+    87% 100%,
+    75% 85%,
+    62% 100%,
+    50% 85%,
+    37% 100%,
+    25% 85%,
+    12% 100%,
+    0 85%
+  );
+}
+
+.hero .papel span:nth-child(2n) {
+  background-color: var(--gold);
+}
+
+.hero .papel span:nth-child(3) {
+  background-color: #56b995;
+}
+
+.hero .agave {
+  position: absolute;
+  bottom: 0;
+  left: 5%;
+  width: 120px;
+  height: 145px;
+  z-index: 3;
+}
+
+.hero .agave span {
+  position: absolute;
+  bottom: -12px;
+  left: 52px;
+  width: 23px;
+  height: 130px;
+  background: #56b995;
+  border: 2px solid var(--ink);
+  border-radius: 100% 0 100% 0;
+  transform-origin: bottom center;
+  transform: rotate(-55deg);
+}
+
+.hero .agave span:nth-child(2) {
+  transform: rotate(-28deg);
+}
+
+.hero .agave span:nth-child(3) {
+  transform: rotate(0deg);
+}
+
+.hero .agave span:nth-child(4) {
+  transform: rotate(28deg);
+}
+
+.hero .agave span:nth-child(5) {
+  transform: rotate(55deg);
+}
+
+@media (max-width: 700px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 45px 0;
+  }
+
+  .hero .art {
+    min-height: 390px;
+  }
+
+  .hero .book {
+    height: 240px;
+  }
+
+  .hero .papel {
+    top: 27px;
+  }
+
+  .hero .agave {
+    transform: scale(0.8);
+    transform-origin: bottom left;
+  }
+}
