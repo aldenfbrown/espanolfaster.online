@@ -1,9 +1,9 @@
 .hero {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
-  gap: 50px;
+  gap: 3.125rem;
   align-items: center;
-  padding: 80px 0 100px;
+  padding: 5rem 0 6.25rem;
 }
 
 .hero #ReactBackgroundSlider {
@@ -23,7 +23,7 @@
   height: 100vh;
   background-image: linear-gradient(0deg, var(--paper) 0vh, transparent 100vh);
   padding: 0;
-  margin: 20px auto;
+  margin: 1.25rem auto;
   z-index: -1;
   opacity: 1;
 }
@@ -41,35 +41,35 @@
     var(--paper) 100vh
   );
   padding: 0;
-  margin: 20px auto;
+  margin: 1.25rem auto;
   z-index: 0;
   opacity: 1;
 }
 
 .hero .content {
   background-color: rgba(247, 244, 235, 0.8);
-  border: 2px solid var(--ink);
-  padding: 10px 24px 20px;
+  border: 0.125rem solid var(--ink);
+  padding: 0.625rem 1.5rem 1.25rem;
 }
 
 .hero small {
   display: block;
-  margin-top: 15px;
+  margin-top: 0.9375rem;
   color: #526056;
   letter-spacing: 0;
 }
 
 .hero .lede {
-  max-width: 530px;
+  max-width: 33.125rem;
   color: var(--ink);
-  font-size: 18px;
+  font-size: 1.125rem;
   line-height: 1.2;
-  margin-bottom: 30px;
+  margin-bottom: 1.875rem;
 }
 
 .hero .art {
   position: relative;
-  min-height: 430px;
+  min-height: 26.875rem;
   overflow: hidden;
   background-color: var(--blue);
   background-image:
@@ -85,52 +85,52 @@
       transparent 75% 87%,
       #ffffff18 87%
     );
-  background-size: 44px 44px;
-  border: 8px solid var(--blue);
-  border-radius: 48% 48% 8px 8px;
-  outline: 2px solid var(--blue);
-  outline-offset: 5px;
+  background-size: 2.75rem 2.75rem;
+  border: 0.5rem solid var(--blue);
+  border-radius: 48% 48% 0.5rem 0.5rem;
+  outline: 0.125rem solid var(--blue);
+  outline-offset: 0.3125rem;
 }
 
 .hero .sun {
   position: absolute;
-  width: 245px;
-  height: 245px;
+  width: 15.3125rem;
+  height: 15.3125rem;
   background: var(--gold);
   border-radius: 50%;
   left: 50%;
-  top: 65px;
+  top: 4.0625rem;
   transform: translateX(-50%);
 }
 
 .hero .book {
   position: absolute;
-  top: 100px;
+  top: 6.25rem;
   left: 50%;
   z-index: 2;
   transform: translateX(-50%) rotate(-9deg);
-  width: 210px;
-  height: 270px;
+  width: 13.125rem;
+  height: 16.875rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 25px;
+  padding: 1.5625rem;
   background: var(--paper);
   color: var(--blue);
-  border: 3px solid var(--ink);
-  box-shadow: 12px 12px 0 #102e65;
+  border: 0.1875rem solid var(--ink);
+  box-shadow: 0.75rem 0.75rem 0 #102e65;
 }
 
 .hero .book > span {
-  font: bold 11px/1.6 monospace;
-  letter-spacing: 2px;
+  font: bold 0.6875rem/1.6 monospace;
+  letter-spacing: 0.125rem;
 }
 
 .hero .book strong {
   font:
-    bold clamp(45px, 5vw, 62px) Georgia,
+    bold clamp(2.8125rem, 5vw, 3.875rem) Georgia,
     serif;
-  letter-spacing: -5px;
+  letter-spacing: -0.3125rem;
 }
 
 .hero .book strong span {
@@ -141,24 +141,24 @@
   position: absolute;
   z-index: 3;
   background: white;
-  border: 2px solid var(--ink);
-  border-radius: 40px;
-  padding: 12px 20px;
+  border: 0.125rem solid var(--ink);
+  border-radius: 2.5rem;
+  padding: 0.75rem 1.25rem;
   font:
-    italic bold 20px Georgia,
+    italic bold 1.25rem Georgia,
     serif;
-  box-shadow: 4px 4px var(--ink);
+  box-shadow: 0.25rem 0.25rem var(--ink);
 }
 
 .hero .bubble.first {
-  top: 75px;
+  top: 4.6875rem;
   left: 5%;
   background: #fff2d9;
   color: var(--accent);
 }
 
 .hero .bubble.second {
-  top: 220px;
+  top: 13.75rem;
   right: 4%;
   background: #f6c84b;
   color: var(--ink);
@@ -167,31 +167,31 @@
 .hero .spark {
   position: absolute;
   right: 12%;
-  top: 85px;
+  top: 5.3125rem;
   color: var(--paper);
-  font-size: 40px;
+  font-size: 2.5rem;
 }
 
 .hero .papel {
   position: absolute;
   z-index: 4;
-  top: 34px;
+  top: 2.125rem;
   left: 0;
   right: 0;
   display: flex;
   justify-content: center;
-  gap: 7px;
+  gap: 0.4375rem;
   transform: rotate(-5deg);
 }
 
 .hero .papel span {
-  width: 47px;
-  height: 45px;
+  width: 2.9375rem;
+  height: 2.8125rem;
   background-color: var(--accent);
   background-image:
-    radial-gradient(circle at 50% 42%, #164a9c 0 5px, transparent 6px),
-    radial-gradient(circle at 25% 65%, #164a9c 0 3px, transparent 4px),
-    radial-gradient(circle at 75% 65%, #164a9c 0 3px, transparent 4px);
+    radial-gradient(circle at 50% 42%, #164a9c 0 0.3125rem, transparent 0.375rem),
+    radial-gradient(circle at 25% 65%, #164a9c 0 0.1875rem, transparent 0.25rem),
+    radial-gradient(circle at 75% 65%, #164a9c 0 0.1875rem, transparent 0.25rem);
   clip-path: polygon(
     0 0,
     100% 0,
@@ -219,19 +219,19 @@
   position: absolute;
   bottom: 0;
   left: 5%;
-  width: 120px;
-  height: 145px;
+  width: 7.5rem;
+  height: 9.0625rem;
   z-index: 3;
 }
 
 .hero .agave span {
   position: absolute;
-  bottom: -12px;
-  left: 52px;
-  width: 23px;
-  height: 130px;
+  bottom: -0.75rem;
+  left: 3.25rem;
+  width: 1.4375rem;
+  height: 8.125rem;
   background: #56b995;
-  border: 2px solid var(--ink);
+  border: 0.125rem solid var(--ink);
   border-radius: 100% 0 100% 0;
   transform-origin: bottom center;
   transform: rotate(-55deg);
@@ -253,23 +253,23 @@
   transform: rotate(55deg);
 }
 
-@media (max-width: 700px) {
+@media (max-width: 43.75rem) {
   .hero {
     grid-template-columns: 1fr;
-    gap: 40px;
-    padding: 45px 0;
+    gap: 2.5rem;
+    padding: 2.8125rem 0;
   }
 
   .hero .art {
-    min-height: 390px;
+    min-height: 24.375rem;
   }
 
   .hero .book {
-    height: 240px;
+    height: 15rem;
   }
 
   .hero .papel {
-    top: 27px;
+    top: 1.6875rem;
   }
 
   .hero .agave {
