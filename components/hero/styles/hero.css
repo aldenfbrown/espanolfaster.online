@@ -49,7 +49,7 @@
 .hero .content {
   background-color: rgba(247, 244, 235, 0.8);
   border: 2px solid var(--ink);
-  padding: 10px 40px 20px;
+  padding: 10px 24px 20px;
 }
 
 .hero small {

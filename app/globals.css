@@ -46,7 +46,6 @@ small {
   font:
     11px/1.5 ui-monospace,
     monospace;
-  letter-spacing: 1.3px;
 }
 .eyebrow {
   color: var(--accent);
@@ -254,9 +253,6 @@ progress {
   background: var(--paper);
   color: var(--ink);
 }
-footer {
-  font-size: 12px !important;
-}
 @media (max-width: 700px) {
   .detail {
     padding-left: 0;
@@ -310,9 +306,6 @@ h1 i,
 h2 i {
   color: var(--accent);
   font-weight: 700;
-}
-.eyebrow {
-  letter-spacing: 1.6px;
 }
 .button {
   background: var(--accent);
@@ -411,9 +404,6 @@ h2 i {
 .closing .button {
   background: var(--gold);
   color: var(--ink);
-}
-footer {
-  color: var(--blue);
 }
 @media (max-width: 700px) {
   .lesson strong {
