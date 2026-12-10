@@ -2,6 +2,7 @@
 import { useState, useEffect } from 'react';
 import Header from '../components/header/header';
 import Hero from '../components/hero/hero';
+import Footer from '../components/footer/footer';
 const lessons = [
   {
     title: 'Learn the words that matter.',
@@ -254,10 +255,7 @@ export default function Home() {
           </a>
         </section>
       </main>
-      <footer className="wrap nav">
-        <span>español / faster</span>
-        <span>Learn a little. Speak a lot.</span>
-      </footer>
+      <Footer />
     </>
   );
 }

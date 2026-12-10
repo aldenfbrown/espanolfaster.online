@@ -254,9 +254,6 @@ progress {
   background: var(--paper);
   color: var(--ink);
 }
-footer {
-  font-size: 12px !important;
-}
 @media (max-width: 700px) {
   .detail {
     padding-left: 0;
@@ -411,9 +408,6 @@ h2 i {
 .closing .button {
   background: var(--gold);
   color: var(--ink);
-}
-footer {
-  color: var(--blue);
 }
 @media (max-width: 700px) {
   .lesson strong {
