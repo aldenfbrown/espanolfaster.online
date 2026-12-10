@@ -6,11 +6,65 @@
   padding: 80px 0 100px;
 }
 
+.hero #ReactBackgroundSlider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100%;
+}
+
+.hero #ReactBackgroundSlider::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: linear-gradient(0deg, var(--paper) 0vh, transparent 100vh);
+  padding: 0;
+  margin: 20px auto;
+  z-index: -1;
+  opacity: 1;
+}
+
+.hero #ReactBackgroundSlider::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: linear-gradient(
+    0deg,
+    transparent 100vh,
+    var(--paper) 100vh
+  );
+  padding: 0;
+  margin: 20px auto;
+  z-index: 0;
+  opacity: 1;
+}
+
+.hero .content {
+  background-color: rgba(247, 244, 235, 0.8);
+  border: 2px solid var(--ink);
+  padding: 10px 40px 20px;
+}
+
 .hero small {
   display: block;
   margin-top: 15px;
   color: #526056;
   letter-spacing: 0;
+}
+
+.hero .lede {
+  max-width: 530px;
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 1.2;
+  margin-bottom: 30px;
 }
 
 .hero .art {
