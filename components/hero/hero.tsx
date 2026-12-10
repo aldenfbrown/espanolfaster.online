@@ -1,9 +1,11 @@
 import './styles/hero.css';
+import BackgroundSliderComponent from '../../components/background-slider/background-slider';
 
 export default function Hero() {
   return (
     <section className="wrap hero">
-      <div>
+      <BackgroundSliderComponent />
+      <div className="content">
         <p className="eyebrow">● APRENDE ESPAÑOL · A PRACTICAL GUIDE</p>
         <h1>
           Speak Spanish
