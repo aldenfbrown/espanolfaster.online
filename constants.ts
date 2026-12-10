@@ -1,10 +1,10 @@
 const constants = {
   // Add your constants here
   backgroundSliderImages: {
-    espanolChalkBoard: './public/images/hero/espanol-chalk-board.jpg',
-    espanolClassroom: './public/images/hero/espanol-classroom-group.jpg',
-    espanolEarlyLearning: './public/images/hero/espanol-early-learning.jpg',
-    espanolLaptop: './public/images/hero/espanol-laptop.jpg',
+    espanolChalkBoard: '/images/hero/espanol-chalk-board.jpg',
+    espanolClassroom: '/images/hero/espanol-classroom-group.jpg',
+    espanolEarlyLearning: '/images/hero/espanol-early-learning.jpg',
+    espanolLaptop: '/images/hero/espanol-laptop.jpg',
   },
 };
 
