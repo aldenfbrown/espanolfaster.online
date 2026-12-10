@@ -46,7 +46,6 @@ small {
   font:
     11px/1.5 ui-monospace,
     monospace;
-  letter-spacing: 1.3px;
 }
 .eyebrow {
   color: var(--accent);
@@ -307,9 +306,6 @@ h1 i,
 h2 i {
   color: var(--accent);
   font-weight: 700;
-}
-.eyebrow {
-  letter-spacing: 1.6px;
 }
 .button {
   background: var(--accent);
