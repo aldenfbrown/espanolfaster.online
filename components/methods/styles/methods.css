@@ -1,0 +1,188 @@
+.methods {
+  padding: 4.375rem 0 5.625rem;
+  border-top: 0.0625rem solid var(--line);
+}
+article {
+  border-top: 0.0625rem solid var(--line);
+}
+article:last-child {
+  border-bottom: 0.0625rem solid var(--line);
+}
+.lesson {
+  width: 100%;
+  background: none;
+  border: 0;
+  display: grid;
+  grid-template-columns: 3.375rem 1fr 1.5625rem;
+  align-items: center;
+  gap: 1.25rem;
+  text-align: left;
+  padding: 1.5625rem 0;
+}
+.number {
+  display: grid;
+  place-items: center;
+  width: 2.8125rem;
+  height: 2.8125rem;
+  border-radius: 50%;
+  background: #eed0bf;
+  font: 0.875rem monospace;
+}
+.n1 {
+  background: #d3e0e8;
+}
+.n2 {
+  background: #eee0a9;
+}
+.n3 {
+  background: #d6e2c9;
+}
+.n4 {
+  background: #e1d7e9;
+}
+.lesson small,
+.lesson strong {
+  display: block;
+}
+.lesson small {
+  color: #59655c;
+}
+.lesson strong {
+  font-size: 1.4375rem;
+  letter-spacing: -0.03125rem;
+}
+.plus {
+  font-size: 1.75rem;
+  color: var(--accent);
+}
+.detail {
+  padding: 0 0 1.875rem 4.625rem;
+  max-width: 59.375rem;
+}
+.exercise {
+  background: #eae6da;
+  padding: 1.25rem;
+  margin: 1.25rem 0;
+}
+.exercise p {
+  margin: 0.375rem 0;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.625rem;
+  margin-top: 0.625rem;
+}
+.flash {
+  border: 0.0625rem solid var(--line);
+  background: #fffdf6;
+  border-radius: 0.375rem;
+  overflow: hidden;
+}
+.phrase {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  text-align: left;
+  background: none;
+  border: 0;
+  padding: 1rem;
+  width: 100%;
+  min-height: 6.25rem;
+}
+.phrase span {
+  font-size: 0.8125rem;
+  color: #59655c;
+}
+.audio {
+  background: none;
+  border: 0;
+  border-top: 0.0625rem solid var(--line);
+  width: 100%;
+  padding: 0.5rem;
+  color: var(--accent);
+  font-size: 0.8125rem;
+}
+@media (max-width: 43.75rem) {
+  .detail {
+    padding-left: 0;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .lesson {
+    gap: 0.75rem;
+    grid-template-columns: 2.8125rem 1fr 1.25rem;
+  }
+  .lesson strong {
+    font-size: 1.1875rem;
+  }
+  .methods {
+    padding: 3.4375rem 0;
+  }
+}
+.methods {
+  border-top: 0;
+  position: relative;
+}
+.methods:before {
+  content: '';
+  display: block;
+  height: 0.9375rem;
+  background: repeating-linear-gradient(
+    45deg,
+    var(--blue) 0 0.5rem,
+    var(--paper) 0.5rem 1rem,
+    var(--accent) 1rem 1.5rem,
+    var(--paper) 1.5rem 2rem,
+    var(--gold) 2rem 2.5rem,
+    var(--paper) 2.5rem 3rem
+  );
+  margin-bottom: 2.1875rem;
+}
+.number {
+  border-radius: 0.3125rem;
+  transform: rotate(-5deg);
+  background: var(--accent);
+  color: white;
+  font-weight: bold;
+  box-shadow: 0.1875rem 0.1875rem var(--ink);
+}
+.n1 {
+  background: var(--blue);
+}
+.n2 {
+  background: var(--gold);
+  color: var(--ink);
+}
+.n3 {
+  background: var(--green);
+}
+.n4 {
+  background: #923e86;
+}
+.lesson strong {
+  font-family: Georgia, serif;
+  font-size: 1.625rem;
+}
+.exercise {
+  background: #f8dfa1;
+  border-left: 0.3125rem solid var(--gold);
+}
+.flash {
+  border: 0.125rem solid var(--blue);
+  border-radius: 0.25rem;
+  box-shadow: 0.1875rem 0.1875rem #164a9c25;
+}
+.phrase strong {
+  color: var(--blue);
+}
+.audio {
+  color: var(--accent);
+  font-weight: bold;
+}
+@media (max-width: 43.75rem) {
+  .lesson strong {
+    font-size: 1.3125rem;
+  }
+}
